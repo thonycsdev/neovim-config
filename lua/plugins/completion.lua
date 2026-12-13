@@ -5,8 +5,8 @@ return {
 		version = "1.*",
 		dependencies = { "rafamadriz/friendly-snippets" },
 		opts = {
-			-- <C-space> opens menu / docs, <C-y> accepts, <C-n>/<C-p> navigate, <C-e> closes
-			keymap = { preset = "default" },
+			-- <C-space> opens menu / docs, <CR> accepts, <C-n>/<C-p> navigate, <C-e> closes
+			keymap = { preset = "enter" },
 			completion = {
 				documentation = { auto_show = true },
 			},
